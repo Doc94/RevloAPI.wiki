@@ -58,14 +58,14 @@ Any reward have a instance class, in this case is a [RewardClass](https://github
 
 The methods in this class are:
 
-### getID
+### .getID()
 
 ```
 Info: Get the reward's ID
 Return: Integer
 ```
 
-### getTITLE
+### .getTITLE()
 
 ```
 Info: Get the reward's title

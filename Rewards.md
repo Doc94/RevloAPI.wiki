@@ -1,13 +1,5 @@
 You can get the rewards registered in revlo and get the info constains in any reward.
 
-# Example
-
-```
-git clone https://github.com/Doc94/RevloAPI.git
-cd RevloAPI
-mvn clean install
-```
-
 ## Basic Example
 Here show a basic example for use the API (More examples in wiki)
 ```java
@@ -57,4 +49,25 @@ public class TestRevlo {
     }
 
 }
+```
+
+
+## Reward Class
+
+Any reward have a instance class, in this case is a [RewardClass](https://github.com/Doc94/RevloAPI/blob/master/src/main/java/net/mrdoc/revloapi/classes/Reward.java).
+
+The methods in this class are:
+
+### getID
+
+```
+Info: Get the reward's ID
+Return: Integer
+```
+
+### getTITLE
+
+```
+Info: Get the reward's title
+Return: String
 ```
